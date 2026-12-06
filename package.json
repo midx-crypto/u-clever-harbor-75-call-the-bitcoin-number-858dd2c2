@@ -1,0 +1,1 @@
+{"description":"Deterministic Bitcoin price call for 00:00 UTC on 8 December 2026: $44,800, with one sentence of reasoning, written to /output/entry.txt","license":"MIT","main":"main.ts","name":"u-clever-harbor-75-call-the-bitcoin-number-858dd2c2","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
